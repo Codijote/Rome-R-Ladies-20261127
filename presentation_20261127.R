@@ -168,9 +168,9 @@ check_outliers_in_country <- function(country) {
 
 ## 4.1 How does my city compare in the regional and world context ---------
 
-data |> filter(City == "Budapest")         # Read desired city ID
+data |> filter(City == "Rome")         # Read desired city ID
 
-my_city_id <- 964                          # Manually input desired city ID
+my_city_id <- 3938                          # Manually input desired city ID
 
 {my_city <-
   data |> 
